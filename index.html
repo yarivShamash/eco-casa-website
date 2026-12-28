@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eco Casa homepage</title>
+<meta name="claude:search" content="A one-page brochure website for an architecture and green-building practice, with a section navigation bar, offered in English, French and Spanish. Visitors read about climate-focused design, building-physics services and certification, browse a gallery of residential projects and contact by WhatsApp or email. White and deep blue with terracotta accents, a serif headline and thin geometric tile lines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1530);--ink:light-dark(#14213d,#eef1f8);--mute:light-dark(#4a5672,#b4bdd3);
+--blue:#16348a;--blue2:light-dark(#16348a,#0f2466);--terra:#c4542b;--terra-ink:light-dark(#b24a23,#ec8a63);
+--line:light-dark(#e3e6ee,#22305a);--card:light-dark(#f6f7fa,#111d40);
+--zl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96' fill='none' stroke='%23c4542b' stroke-width='.8' opacity='.2'%3E%3Crect x='24' y='24' width='48' height='48'/%3E%3Crect x='24' y='24' width='48' height='48' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Cpath d='M0 0l14 14M96 0L82 14M0 96l14-14M96 96L82 82'/%3E%3C/svg%3E");
+--zw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96' fill='none' stroke='%23ffffff' stroke-width='.8' opacity='.16'%3E%3Crect x='24' y='24' width='48' height='48'/%3E%3Crect x='24' y='24' width='48' height='48' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='12'/%3E%3Cpath d='M0 0l14 14M96 0L82 14M0 96l14-14M96 96L82 82'/%3E%3C/svg%3E")}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+@media(min-width:1000px){html{scroll-padding-top:72px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6.2vw,72px);letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:26px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(48px,7vw,104px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid currentColor}
+.btn svg{width:20px;height:20px;flex:none}
+.wa{background:#1f9d55;border-color:#1f9d55;color:#fff}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.ph{background:light-dark(#fff3cf,#3d3313);color:light-dark(#6b4c00,#ffe08a);border:1px dashed light-dark(#d9a400,#a88a2c);border-radius:6px;padding:1px 6px;font-size:.9em}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;min-height:64px}
+.nav{display:flex;gap:4px;order:5;flex-basis:100%;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px);border-top:1px solid var(--line)}
+.nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 12px;font-weight:600;font-size:15px;text-decoration:none;color:var(--mute);border-bottom:2px solid transparent}
+.nav a:hover{color:var(--ink)}.nav a.on{color:var(--ink);border-bottom-color:var(--terra)}
+@media(min-width:1000px){.nav{order:0;flex-basis:auto;margin:0 8px 0 0;padding:0;border:0}.nav a{min-height:64px}}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600;text-decoration:none;margin-inline-end:auto;white-space:nowrap}
+.brand small{display:block;font:500 12px/1.2 Manrope,sans-serif;color:var(--mute)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{font:700 13px Manrope,sans-serif;min-width:44px;min-height:38px;border:0;border-radius:999px;background:none;color:var(--mute);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--blue);color:#fff}
+header .wa{min-height:44px;padding:0 14px}
+@media(max-width:560px){header .wa span{display:none}header .wa{padding:0 12px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--bg)}
+.hero-img{position:relative;height:min(52vh,460px)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero-txt{padding:32px max(5vw,16px) 44px;background-image:var(--zl);background-position:right -30px bottom -30px;display:grid;gap:20px;align-content:center}
+.hero-txt p{font-size:clamp(16px,1.6vw,19px);color:var(--mute);max-width:36em}
+.kick{font-weight:700;color:var(--terra-ink);font-size:15px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ghost{color:var(--blue)}
+:root[data-theme=dark] .ghost{color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ghost{color:#fff}}
+@media(min-width:900px){
+ .hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:calc(100vh - 65px);max-height:860px}
+ .hero-img{height:auto;order:2}
+ .hero-txt{padding-inline:max(5vw,16px) 56px;padding-block:56px}
+}
+.cap{position:absolute;inset-inline-start:12px;bottom:12px;background:rgba(11,21,48,.72);color:#fff;font-size:13px;padding:4px 10px;border-radius:4px}
+
+/* pillars */
+.pillars{background:var(--blue2);color:#fff;background-image:var(--zw)}
+.pillars h2{max-width:16em}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1px;background:rgba(255,255,255,.18);margin-top:40px;border:1px solid rgba(255,255,255,.18)}
+.pgrid div{background:var(--blue2);padding:28px 24px;display:grid;gap:10px;align-content:start}
+.pgrid svg{width:40px;height:40px;stroke:#f0a07e;fill:none;stroke-width:1.5}
+.pgrid p{color:#d6ddf2}
+
+/* services */
+.svc-head{display:grid;gap:16px;max-width:44em}
+.svc-head p{color:var(--mute)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 48px;margin-top:40px}
+.sgrid article{padding:24px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px}
+.sgrid article span{grid-row:span 2;width:46px;height:46px;border-radius:50%;background:color-mix(in srgb,var(--terra) 14%,transparent);display:grid;place-items:center}
+.sgrid svg{width:24px;height:24px;stroke:var(--terra-ink);fill:none;stroke-width:1.6}
+.sgrid p{color:var(--mute)}
+.certs{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px;align-items:center}
+.certs b{font:700 15px Manrope,sans-serif;border:1.5px solid var(--ink);padding:8px 16px;border-radius:4px}
+.certs small{color:var(--mute);font-size:14px}
+
+/* projects */
+.proj{background:var(--card)}
+.proj-top{display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between}
+.proj-top p{color:var(--mute);max-width:36em;margin-top:12px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:32px;padding-bottom:12px;padding-inline:max(5vw,16px);scroll-padding-inline:max(5vw,16px);scrollbar-width:thin}
+.rail figure{margin:0;flex:0 0 min(82vw,560px);scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.rail figcaption{padding-top:14px;display:grid;gap:4px}
+.rail figcaption b{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-weight:600;line-height:1.1}
+.rail figcaption span{color:var(--mute);font-size:14px}
+
+/* about */
+.about .wrap{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:800px){.about .wrap{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}}
+.arch{aspect-ratio:3/4;max-width:360px;width:100%;border-radius:999px 999px 0 0;background:var(--card);background-image:var(--zl);border:1.5px solid var(--terra);display:grid;place-items:center;text-align:center;padding:24px;color:var(--mute)}
+.about-txt{display:grid;gap:18px}
+.about-txt p{font-size:17px;max-width:38em}
+
+/* contact */
+.contact{background:var(--terra);color:#fff;background-image:var(--zw)}
+.contact .wrap{display:grid;gap:24px;justify-items:start}
+.contact p{font-size:18px;max-width:34em}
+.contact .ctas .btn:not(.wa){color:#fff}
+.lines{display:flex;flex-wrap:wrap;gap:8px 32px;font-size:16px}
+.lines .ph{background:rgba(255,255,255,.18);color:#fff;border-color:rgba(255,255,255,.6)}
+footer{padding:28px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top">Eco Casa<small data-t="tag">Architecture · Green building</small></a>
+  <nav class="nav" aria-label="Sections"><a href="#approach" data-t="nA">Approach</a><a href="#services" data-t="nS">Services</a><a href="#projects" data-t="nP">Projects</a><a href="#about" data-t="nB">About</a><a href="#contact" data-t="nC">Contact</a></nav>
+  <div class="lang" role="group" aria-label="Language">
+   <button id="l-en" data-l="en" aria-pressed="true">EN</button>
+   <button id="l-fr" data-l="fr" aria-pressed="false">FR</button>
+   <button id="l-es" data-l="es" aria-pressed="false">ES</button>
+  </div>
+  <a class="btn wa" href="#contact" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="hero-img"><img src="img/yitzhak-sadeh.webp" alt="White residential building with deep balconies and palm trees at dusk"><span class="cap" data-t="capHero">Residential building, Tel Aviv</span></div>
+ <div class="hero-txt">
+  <span class="kick" data-t="kick">Architecture and building physics</span>
+  <h1 data-t="h1">Buildings designed for hot climates.</h1>
+  <p data-t="lead">Eco Casa is the architecture and green-building practice of Avi Elias. We help developers deliver buildings that stay cool, use less energy and meet LEED and BREEAM, from the first sketch to certification.</p>
+  <div class="ctas">
+   <a class="btn wa" href="#contact"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span data-t="ctaWa">Message on WhatsApp</span></a>
+   <a class="btn ghost" href="#projects" data-t="ctaProj">See projects</a>
+  </div>
+ </div>
+</section>
+
+<section class="pillars band" id="approach">
+ <div class="wrap">
+  <h2 data-t="pH">One consultant for design, engineering and certification.</h2>
+  <div class="pgrid" id="pgrid"></div>
+ </div>
+</section>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <div class="svc-head">
+   <h2 data-t="sH">Services</h2>
+   <p data-t="sP">Every discipline a modern building needs to perform in heat, coordinated from the start of design.</p>
+  </div>
+  <div class="sgrid" id="sgrid"></div>
+  <div class="certs"><b>LEED</b><b>BREEAM</b><small data-t="certNote">International green building standards</small></div>
+ </div>
+</section>
+
+<section class="proj band" id="projects">
+ <div class="wrap proj-top">
+  <div><h2 data-t="prH">Selected projects</h2><p data-t="prP">Residential projects in Israel's Mediterranean climate: long, hot summers and strong sun.</p></div>
+  <div class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div>
+ </div>
+ <div class="rail" id="rail" tabindex="0"></div>
+</section>
+
+<section class="about band" id="about">
+ <div class="wrap">
+  <div class="arch"><span class="ph">Portrait of Avi</span></div>
+  <div class="about-txt">
+   <h2 data-t="aH">About Avi</h2>
+   <p><span class="ph">Bio to be written: years of practice, education and licences, number and type of projects, certifications held (LEED AP, BREEAM Assessor), languages spoken.</span></p>
+   <p data-t="aP">Avi works with developers from the earliest design stage, when decisions about orientation, shading and envelope cost least and save most.</p>
+  </div>
+ </div>
+</section>
+
+<section class="contact band" id="contact">
+ <div class="wrap">
+  <h2 data-t="cH">Let's talk about your project.</h2>
+  <p data-t="cP">Send the plans or a short description. Avi will tell you where the building can save energy and what certification is within reach.</p>
+  <div class="ctas">
+   <a class="btn wa" href="#contact"><span data-t="ctaWa">Message on WhatsApp</span></a>
+   <a class="btn" href="#contact" data-t="ctaMail">Send an email</a>
+  </div>
+  <div class="lines"><span class="ph">WhatsApp number</span><span class="ph">Email address</span><span class="ph">Office location</span></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Eco Casa · Avi Elias</span><span data-t="foot">Architecture · Green building · Thermal · Acoustics · Hydrology · Radiation · Environment</span></div></footer>
+
+<script>
+{
+const T={
+en:{tag:"Architecture · Green building",nA:"Approach",nS:"Services",nP:"Projects",nB:"About",nC:"Contact",capHero:"Residential building, Tel Aviv",kick:"Architecture and building physics",h1:"Buildings designed for hot climates.",lead:"Eco Casa is the architecture and green-building practice of Avi Elias. We help developers deliver buildings that stay cool, use less energy and meet LEED and BREEAM, from the first sketch to certification.",ctaWa:"Message on WhatsApp",ctaProj:"See projects",pH:"One consultant for design, engineering and certification.",sH:"Services",sP:"Every discipline a modern building needs to perform in heat, coordinated from the start of design.",certNote:"International green building standards",prH:"Selected projects",prP:"Residential projects in Israel's Mediterranean climate: long, hot summers and strong sun.",aH:"About Avi",aP:"Avi works with developers from the earliest design stage, when decisions about orientation, shading and envelope cost least and save most.",cH:"Let's talk about your project.",cP:"Send the plans or a short description. Avi will tell you where the building can save energy and what certification is within reach.",ctaMail:"Send an email",foot:"Architecture · Green building · Thermal · Acoustics · Hydrology · Radiation · Environment",role:"Avi's role: to be confirmed",prev:"Previous",next:"Next",
+ pil:[["Design that answers the climate","Architecture shaped by sun, heat and local building traditions, not adapted after the fact."],["Engineering under one roof","Thermal, acoustics, hydrology, radiation and environment handled together, so nothing falls between consultants."],["Certification and green finance","LEED and BREEAM documentation that opens the door to green loans and investors."],["Lower costs for the building's life","A smaller cooling load means smaller systems, lower bills and a stronger sale price."]],
+ svc:[["Green building and certification","LEED and BREEAM strategy, credit planning and full documentation."],["Thermal performance","Envelope, shading and glazing analysis to cut heat gain and cooling loads."],["Acoustics","Protection from street and equipment noise, sound insulation between homes."],["Hydrology","Stormwater management, drainage and water-saving design."],["Radiation","Electromagnetic radiation surveys and safe placement of electrical rooms."],["Environment","Environmental studies, daylight, wind and microclimate around the building."]]},
+fr:{tag:"Architecture · Construction durable",nA:"Approche",nS:"Services",nP:"Projets",nB:"À propos",nC:"Contact",capHero:"Immeuble résidentiel, Tel-Aviv",kick:"Architecture et physique du bâtiment",h1:"Des bâtiments conçus pour les climats chauds.",lead:"Eco Casa est le cabinet d'architecture et de construction durable d'Avi Elias. Nous accompagnons les promoteurs pour livrer des bâtiments qui restent frais, consomment moins d'énergie et répondent aux exigences LEED et BREEAM, de la première esquisse à la certification.",ctaWa:"Écrire sur WhatsApp",ctaProj:"Voir les projets",pH:"Un seul consultant pour la conception, l'ingénierie et la certification.",sH:"Services",sP:"Toutes les disciplines dont un bâtiment moderne a besoin pour bien fonctionner sous la chaleur, coordonnées dès le début de la conception.",certNote:"Référentiels internationaux de construction durable",prH:"Projets choisis",prP:"Projets résidentiels sous le climat méditerranéen d'Israël : des étés longs et chauds, un soleil intense.",aH:"À propos d'Avi",aP:"Avi intervient dès les premières étapes de la conception, quand les choix d'orientation, de protection solaire et d'enveloppe coûtent le moins et rapportent le plus.",cH:"Parlons de votre projet.",cP:"Envoyez les plans ou une courte description. Avi vous dira où le bâtiment peut économiser de l'énergie et quelle certification est à votre portée.",ctaMail:"Envoyer un e-mail",foot:"Architecture · Construction durable · Thermique · Acoustique · Hydrologie · Rayonnements · Environnement",role:"Rôle d'Avi : à confirmer",prev:"Précédent",next:"Suivant",
+ pil:[["Une conception qui répond au climat","Une architecture pensée pour le soleil, la chaleur et les traditions constructives locales, et non adaptée après coup."],["L'ingénierie sous un même toit","Thermique, acoustique, hydrologie, rayonnements et environnement traités ensemble, sans rien laisser entre deux bureaux d'études."],["Certification et financement vert","Une documentation LEED et BREEAM qui ouvre l'accès aux prêts verts et aux investisseurs."],["Des coûts réduits sur toute la vie du bâtiment","Moins de besoins en climatisation : des équipements plus petits, des factures plus basses et un meilleur prix de vente."]],
+ svc:[["Construction durable et certification","Stratégie LEED et BREEAM, planification des crédits et dossier complet."],["Performance thermique","Analyse de l'enveloppe, des protections solaires et des vitrages pour réduire les apports de chaleur et la climatisation."],["Acoustique","Protection contre le bruit de la rue et des équipements, isolation phonique entre logements."],["Hydrologie","Gestion des eaux pluviales, drainage et conception économe en eau."],["Rayonnements","Mesures des rayonnements électromagnétiques et implantation sûre des locaux électriques."],["Environnement","Études environnementales, lumière naturelle, vent et microclimat autour du bâtiment."]]},
+es:{tag:"Arquitectura · Construcción sostenible",nA:"Enfoque",nS:"Servicios",nP:"Proyectos",nB:"Sobre Avi",nC:"Contacto",capHero:"Edificio residencial, Tel Aviv",kick:"Arquitectura y física de la edificación",h1:"Edificios diseñados para climas cálidos.",lead:"Eco Casa es el estudio de arquitectura y construcción sostenible de Avi Elias. Ayudamos a los promotores a entregar edificios que se mantienen frescos, consumen menos energía y cumplen LEED y BREEAM, desde el primer boceto hasta la certificación.",ctaWa:"Escribir por WhatsApp",ctaProj:"Ver proyectos",pH:"Un solo consultor para diseño, ingeniería y certificación.",sH:"Servicios",sP:"Todas las disciplinas que un edificio moderno necesita para funcionar bien con calor, coordinadas desde el inicio del diseño.",certNote:"Estándares internacionales de construcción sostenible",prH:"Proyectos seleccionados",prP:"Proyectos residenciales en el clima mediterráneo de Israel: veranos largos y calurosos, sol intenso.",aH:"Sobre Avi",aP:"Avi trabaja con los promotores desde la primera fase del diseño, cuando las decisiones de orientación, sombreado y envolvente cuestan menos y ahorran más.",cH:"Hablemos de su proyecto.",cP:"Envíe los planos o una breve descripción. Avi le dirá dónde puede ahorrar energía el edificio y qué certificación está a su alcance.",ctaMail:"Enviar un correo",foot:"Arquitectura · Construcción sostenible · Térmica · Acústica · Hidrología · Radiación · Medio ambiente",role:"Papel de Avi: por confirmar",prev:"Anterior",next:"Siguiente",
+ pil:[["Un diseño que responde al clima","Arquitectura pensada para el sol, el calor y las tradiciones constructivas locales, no adaptada a posteriori."],["Ingeniería bajo un mismo techo","Térmica, acústica, hidrología, radiación y medio ambiente tratadas juntas, sin que nada quede entre consultores."],["Certificación y financiación verde","Documentación LEED y BREEAM que abre la puerta a préstamos verdes e inversores."],["Menores costes durante toda la vida del edificio","Menos carga de refrigeración: equipos más pequeños, facturas más bajas y mejor precio de venta."]],
+ svc:[["Construcción sostenible y certificación","Estrategia LEED y BREEAM, planificación de créditos y documentación completa."],["Comportamiento térmico","Análisis de envolvente, sombreado y acristalamiento para reducir la ganancia de calor y la refrigeración."],["Acústica","Protección frente al ruido de la calle y de los equipos, aislamiento acústico entre viviendas."],["Hidrología","Gestión de aguas pluviales, drenaje y diseño de ahorro de agua."],["Radiación","Mediciones de radiación electromagnética y ubicación segura de cuartos eléctricos."],["Medio ambiente","Estudios ambientales, luz natural, viento y microclima alrededor del edificio."]]}
+};
+const PI=['<circle cx="20" cy="20" r="7"/><path d="M20 4v5M20 31v5M4 20h5M31 20h5M8.7 8.7l3.5 3.5M27.8 27.8l3.5 3.5M8.7 31.3l3.5-3.5M27.8 12.2l3.5-3.5"/>','<path d="M6 34V14l14-8 14 8v20H6Z"/><path d="M14 34V22h12v12"/>','<path d="M20 4l4 8 9 1.3-6.5 6.3 1.5 9-8-4.2-8 4.2 1.5-9L7 13.3l9-1.3 4-8Z"/>','<path d="M6 30l9-9 6 6 13-13"/><path d="M26 14h8v8"/>'];
+const SI=['<path d="M12 21c-4-3-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-3 8-7 11Z"/><path d="M12 21V9"/>','<circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>','<path d="M4 9v6h4l5 4V5L8 9H4Z"/><path d="M17 8a5 5 0 0 1 0 8M20 5a9 9 0 0 1 0 14"/>','<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11Z"/>','<path d="M12 12v9M8 21h8"/><path d="M7 7a7 7 0 0 1 10 0M4.5 4.5a10.5 10.5 0 0 1 15 0"/><circle cx="12" cy="11" r="1.5"/>','<path d="M3 20h18M6 20V10l6-6 6 6v10"/><path d="M10 20v-5h4v5"/>'];
+const P=[["yitzhak-sadeh","Yitzhak Sadeh 78–80","Tel Aviv"],["ora-bat-yam","Ora","Bat Yam"],["narsha-yam","Narsha Yam",""],["towers","Residential towers",""],["complex","Residential complex",""]];
+const $=i=>document.getElementById(i);
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+function set(l){
+ if(!T[l])l='en';const t=T[l];
+ document.documentElement.lang=l;
+ document.querySelectorAll('[data-t]').forEach(e=>{if(t[e.dataset.t])e.textContent=t[e.dataset.t]});
+ $('pgrid').innerHTML=t.pil.map((p,i)=>`<div><svg viewBox="0 0 40 40">${PI[i]}</svg><h3>${esc(p[0])}</h3><p>${esc(p[1])}</p></div>`).join('');
+ $('sgrid').innerHTML=t.svc.map((s,i)=>`<article><span><svg viewBox="0 0 24 24">${SI[i]}</svg></span><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></article>`).join('');
+ $('rail').innerHTML=P.map(p=>`<figure><img loading="lazy" src="img/${p[0]}.webp" alt="${esc(p[1])}"><figcaption><b>${esc(p[1])}${p[2]?', '+esc(p[2]):''}</b><span class="ph">${esc(t.role)}</span></figcaption></figure>`).join('');
+ $('prev').ariaLabel=t.prev;$('next').ariaLabel=t.next;
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{set(b.dataset.l);history.replaceState(null,'','#'+b.dataset.l)}));
+const step=d=>{const r=$('rail'),f=r.querySelector('figure');r.scrollBy({left:d*(f.offsetWidth+20),behavior:'smooth'})};
+$('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
+$('rail').addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+const nav=[...document.querySelectorAll('.nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nav.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+nav.forEach(a=>{const t=document.querySelector(a.getAttribute('href'));t&&spy.observe(t);a.addEventListener('click',e=>{e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})});
+const fromHash=()=>{const h=location.hash.slice(1);if(T[h])set(h)};
+addEventListener('hashchange',fromHash);
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+const h=location.hash.slice(1);
+set(T[h]?h:saved||(navigator.language||'en').slice(0,2));
+}
+</script>
+</body>
+</html>
